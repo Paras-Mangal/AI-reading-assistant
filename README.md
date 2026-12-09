@@ -2,7 +2,9 @@
 
 A voice-controlled PDF reader made as our Class 12 Artificial Intelligence final project (CBSE, 2024-25).
 
-You speak a command, and the app reads a PDF page aloud, gives a short summary of it, or describes the pictures on it. It is meant to help people who find it hard to read a screen, such as people with low vision.
+You speak a command, and the app reads a PDF page aloud, gives a short summary of it, or describes the pictures on it.
+
+This project was made as a social service project. Its main aim is to help people who cannot easily read on their own, such as people with low vision, or people with a mental or physical disability who usually need someone else to read books to them. With this app, they can listen to any PDF, get a short summary of it, and know what the pictures show, just by using their voice. This way they do not have to depend on another person and can read by themselves. Even though it was not made for them, it can also be useful for young children who cannot read well yet.
 
 ## Features
 
