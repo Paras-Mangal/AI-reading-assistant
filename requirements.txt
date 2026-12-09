@@ -1,0 +1,18 @@
+# Core AI models
+torch
+transformers>=4.30,<5   # v5 removed the "summarization" pipeline used in this project
+
+# PDF handling
+PyPDF2
+PyMuPDF
+
+# Images
+Pillow
+
+# Voice input and output
+SpeechRecognition
+PyAudio
+pyttsx3
+
+# Number words to digits
+inflect

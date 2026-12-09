@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Files the app creates while running
+extracted_images/
+session_log.txt
+last_pdf.txt
+
+# OS files
+.DS_Store
+Thumbs.db
