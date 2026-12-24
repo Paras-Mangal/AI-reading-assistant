@@ -89,3 +89,4 @@ The app opens in full screen. Use the **Exit** button to close it.
 ## Contact
 
 LinkedIn: https://www.linkedin.com/in/paras-mangal/
+GitHub: https://github.com/Paras-Mangal
