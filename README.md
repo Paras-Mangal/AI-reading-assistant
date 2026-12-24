@@ -85,3 +85,7 @@ The app opens in full screen. Use the **Exit** button to close it.
 - Paras Mangal
 - Irtiqua Asif
 - Dev Siddarth Makin
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/paras-mangal/
